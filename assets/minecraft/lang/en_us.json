@@ -1,0 +1,8 @@
+{
+  "block.minecraft.lapis_ore": "La Peace Ore",
+  "block.minecraft.deepslate_lapis_ore": "La Peace Deepslate Ore",
+  "block.minecraft.lapis_block": "La Peace Block",
+  "item.minecraft.lapis_lazuli": "La Peace",
+  "container.enchant.lapis.one": "1 La Peace",
+  "container.enchant.lapis.many": "%s La Peace"
+}

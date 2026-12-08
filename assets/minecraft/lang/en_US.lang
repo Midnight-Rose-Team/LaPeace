@@ -1,0 +1,5 @@
+item.dyePowder.blue.name=La Peace
+tile.oreLapis.name=La Peace Ore
+tile.blockLapis.name=La Peace Block
+container.enchant.lapis.one=1 La Peace
+container.enchant.lapis.many=%s La Peace

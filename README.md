@@ -12,13 +12,9 @@ Renamed entries:
 
 - **Created by:** Midnight Rose Organization
 - **License:** ARR (All Rights Reserved)
-- **Supported:** Minecraft Java Edition 26.1 through 26.3
+- **Supported:** Minecraft Java Edition 1.16 through 26.3
 - **Language:** English (US)
 
 ## Install
 
 Place the `LaPeace` folder or `LaPeace.zip` in your Minecraft `resourcepacks` folder, then enable it under **Options → Resource Packs**. Use English (US) as the game language to see the renamed item.
-
-## Compatibility
-
-The pack metadata declares resource-pack formats **84.0–97.1**, covering Java Edition **26.1 through 26.3**. The language overrides are compatible across those releases. Bedrock Edition and Java versions older than 26.1 are not included in this declared range.
